@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "message": "CONTACT ADMIN FOR ACCESS",
+  "users": [
+    {
+      "name": "SNP",
+      "hash": "c68a587d2037b23752ebf56c8230605f5b52cdc659f26719dacefedb8d093db5",
+      "active": true
+    }
+  ]
+}
