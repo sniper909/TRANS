@@ -1,10 +1,25 @@
 {
   "enabled": true,
-  "message": "CONTACT ADMIN FOR ACCESS",
+  "message": "CONTACT THE ADMIN",
   "users": [
     {
-      "name": "SNP",
-      "hash": "c68a587d2037b23752ebf56c8230605f5b52cdc659f26719dacefedb8d093db5",
+      "name": "1",
+      "hash": "8bffa1ab5358fc994c745b05f4813fc3d6baf45787f6f692001a44041976d62f",
+      "active": true
+    },
+    {
+      "name": "2",
+      "hash": "65de16778e61c2d4e14bd61360a312be4636a1ed4b513e8c7508dc91c9fc7caf",
+      "active": true
+    },
+    {
+      "name": "3",
+      "hash": "e58619a3a202fa11c53bde095410d2ccf5d1415d1b3921e5f07b127721e3ef54",
+      "active": true
+    },
+    {
+      "name": "4",
+      "hash": "20a71d383cda0f0ce8464a32f3ca6fb86827c0675a960a9bf8edf5e326943d7d",
       "active": true
     }
   ]
